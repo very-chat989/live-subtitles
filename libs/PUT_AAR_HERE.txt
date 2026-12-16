@@ -1,1 +1,0 @@
-Put sherpa-onnx-static-link-onnxruntime-2.0.3.aar in this folder (see README).
